@@ -14,6 +14,12 @@ Servidor [MCP](https://modelcontextprotocol.io) para o Claude (ou qualquer clien
 
 > **Atenção:** este servidor pode reembolsar vendas e sacar saldo. Leia o [SECURITY.md](SECURITY.md), principalmente a seção sobre a confirmação ser uma convenção, e crie a chave da Kiwify só com as permissões que você realmente quer liberar.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Acompanhar vendas, saldo e saques de um infoproduto exigia o painel, e os compradores têm dados pessoais. | Resumo e vendas com UTM, dados de comprador mascarados (LGPD), e reembolso e saque tratados como irreversíveis: prévia, confirmação e chave que impede repetição. |
+
 ## Ferramentas
 
 Leitura:
